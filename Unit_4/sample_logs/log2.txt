@@ -1,0 +1,4 @@
+INFO: Backup completed
+ERROR: File not found
+WARNING: Slow response
+INFO: Application closed
